@@ -1,0 +1,98 @@
+invoice_id,customer_name,amount,invoice_date,due_date,status
+INV-001,Priya Foods Pvt Ltd,25000,2026-07-04,2026-07-18,pending
+INV-002,Nexlite Solutions,5000,2026-07-08,2026-07-22,pending
+INV-003,Sharma Traders,25000,2026-07-18,2026-08-01,pending
+INV-004,Sharma Traders,2500,2026-07-01,2026-07-15,pending
+INV-005,Priya Foods Pvt Ltd,18500,2026-07-20,2026-08-03,pending
+INV-006,Sunrise Pharma,25000,2026-07-21,2026-08-04,pending
+INV-007,Lakshmi Agencies,5000,2026-07-15,2026-07-29,pending
+INV-008,Nexlite Solutions,42000,2026-07-01,2026-07-15,pending
+INV-009,Nexlite Solutions,8400,2026-07-09,2026-07-23,pending
+INV-010,Omkar Industries,2500,2026-07-03,2026-07-17,pending
+INV-011,Lakshmi Agencies,42000,2026-07-12,2026-07-26,pending
+INV-012,Anand Dairy Co,2500,2026-07-15,2026-07-29,pending
+INV-013,Bharat Textiles,2500,2026-07-18,2026-08-01,pending
+INV-014,Lakshmi Agencies,18500,2026-07-12,2026-07-26,pending
+INV-015,Metro Hardware,2500,2026-07-02,2026-07-16,pending
+INV-016,GreenKart Organics,8400,2026-07-03,2026-07-17,pending
+INV-017,TechnoServe India,12000,2026-07-09,2026-07-23,pending
+INV-018,GreenKart Organics,8400,2026-07-12,2026-07-26,pending
+INV-019,Sharma Traders,25000,2026-07-21,2026-08-04,pending
+INV-020,Sunrise Pharma,5000,2026-07-18,2026-08-01,pending
+INV-021,Bharat Textiles,12000,2026-07-13,2026-07-27,pending
+INV-022,Metro Hardware,18500,2026-07-08,2026-07-22,pending
+INV-023,Priya Foods Pvt Ltd,2500,2026-07-08,2026-07-22,pending
+INV-024,Sharma Traders,12000,2026-07-09,2026-07-23,pending
+INV-025,GreenKart Organics,25000,2026-07-11,2026-07-25,pending
+INV-026,TechnoServe India,12000,2026-07-21,2026-08-04,pending
+INV-027,Sunrise Pharma,5000,2026-07-08,2026-07-22,pending
+INV-028,Omkar Industries,8400,2026-07-19,2026-08-02,pending
+INV-029,GreenKart Organics,12000,2026-07-12,2026-07-26,pending
+INV-030,Priya Foods Pvt Ltd,12000,2026-07-03,2026-07-17,pending
+INV-031,Nexlite Solutions,5000,2026-07-21,2026-08-04,pending
+INV-032,Sharma Traders,12000,2026-07-20,2026-08-03,pending
+INV-033,Anand Dairy Co,18500,2026-07-15,2026-07-29,pending
+INV-034,Metro Hardware,25000,2026-07-04,2026-07-18,pending
+INV-035,Metro Hardware,42000,2026-07-09,2026-07-23,pending
+INV-036,Nexlite Solutions,8400,2026-07-14,2026-07-28,pending
+INV-037,Anand Dairy Co,25000,2026-07-09,2026-07-23,pending
+INV-038,Metro Hardware,18500,2026-07-04,2026-07-18,pending
+INV-039,Nexlite Solutions,18500,2026-07-07,2026-07-21,pending
+INV-040,Anand Dairy Co,5000,2026-07-18,2026-08-01,pending
+INV-041,TechnoServe India,18500,2026-07-11,2026-07-25,pending
+INV-042,GreenKart Organics,8400,2026-07-10,2026-07-24,pending
+INV-043,Sharma Traders,18500,2026-07-03,2026-07-17,pending
+INV-044,Anand Dairy Co,42000,2026-07-03,2026-07-17,pending
+INV-045,Anand Dairy Co,5000,2026-07-16,2026-07-30,pending
+INV-046,Omkar Industries,18500,2026-07-20,2026-08-03,pending
+INV-047,Sunrise Pharma,18500,2026-07-07,2026-07-21,pending
+INV-048,Kavya Enterprises,25000,2026-07-21,2026-08-04,pending
+INV-049,GreenKart Organics,2500,2026-07-08,2026-07-22,pending
+INV-050,Anand Dairy Co,2500,2026-07-19,2026-08-02,pending
+INV-051,Sharma Traders,5000,2026-07-01,2026-07-15,pending
+INV-052,Sharma Traders,2500,2026-07-08,2026-07-22,pending
+INV-053,Sharma Traders,42000,2026-07-11,2026-07-25,pending
+INV-054,GreenKart Organics,8400,2026-07-16,2026-07-30,pending
+INV-055,Lakshmi Agencies,25000,2026-07-19,2026-08-02,pending
+INV-056,Omkar Industries,42000,2026-07-16,2026-07-30,pending
+INV-057,Kavya Enterprises,2500,2026-07-14,2026-07-28,pending
+INV-058,Metro Hardware,12000,2026-07-02,2026-07-16,pending
+INV-059,Sunrise Pharma,2500,2026-07-13,2026-07-27,pending
+INV-060,GreenKart Organics,42000,2026-07-04,2026-07-18,pending
+INV-061,Omkar Industries,75000,2026-07-05,2026-07-19,pending
+INV-062,TechnoServe India,60000,2026-07-03,2026-07-17,pending
+INV-063,Anand Dairy Co,50000,2026-07-21,2026-08-04,pending
+INV-064,Omkar Industries,50000,2026-07-06,2026-07-20,pending
+INV-065,Nexlite Solutions,50000,2026-07-02,2026-07-16,pending
+INV-066,Bharat Textiles,60000,2026-07-15,2026-07-29,pending
+INV-067,Metro Hardware,100000,2026-07-18,2026-08-01,pending
+INV-068,Bharat Textiles,30000,2026-07-07,2026-07-21,pending
+INV-069,Priya Foods Pvt Ltd,100000,2026-07-18,2026-08-01,pending
+INV-070,Lakshmi Agencies,30000,2026-07-02,2026-07-16,pending
+INV-071,Priya Foods Pvt Ltd,100000,2026-07-06,2026-07-20,pending
+INV-072,Sharma Traders,30000,2026-07-06,2026-07-20,pending
+INV-073,Omkar Industries,23800,2026-07-08,2026-07-22,pending
+INV-074,Lakshmi Agencies,23800,2026-07-08,2026-07-22,pending
+INV-075,Sharma Traders,7300,2026-07-20,2026-08-03,pending
+INV-076,Lakshmi Agencies,23800,2026-07-19,2026-08-02,pending
+INV-077,GreenKart Organics,15600,2026-07-09,2026-07-23,pending
+INV-078,GreenKart Organics,23800,2026-07-11,2026-07-25,pending
+INV-079,Metro Hardware,14000,2026-07-05,2026-07-19,pending
+INV-080,Sharma Traders,14000,2026-07-11,2026-07-25,pending
+INV-081,Anand Dairy Co,9000,2026-07-03,2026-07-17,pending
+INV-082,Kavya Enterprises,14000,2026-07-05,2026-07-19,pending
+INV-083,Bharat Textiles,11000,2026-07-12,2026-07-26,pending
+INV-084,Metro Hardware,22000,2026-07-20,2026-08-03,pending
+INV-085,Nexlite Solutions,22000,2026-07-04,2026-07-18,pending
+INV-086,Nexlite Solutions,6000,2026-07-18,2026-08-01,pending
+INV-087,Metro Hardware,9500,2026-07-07,2026-07-21,pending
+INV-088,Metro Hardware,6000,2026-07-03,2026-07-17,pending
+INV-089,Metro Hardware,40000,2026-07-05,2026-07-19,pending
+INV-090,Anand Dairy Co,40000,2026-07-15,2026-07-29,pending
+INV-091,Sharma Traders,40000,2026-07-04,2026-07-18,pending
+INV-092,Nexlite Solutions,4800,2026-07-14,2026-07-28,pending
+INV-093,Kavya Enterprises,13200,2026-07-02,2026-07-16,pending
+INV-094,Kavya Enterprises,4800,2026-07-04,2026-07-18,pending
+INV-095,Sunrise Pharma,58000,2026-07-20,2026-08-03,pending
+INV-096,Nexlite Solutions,35000,2026-07-08,2026-07-22,pending
+INV-097,Priya Foods Pvt Ltd,35000,2026-07-14,2026-07-28,pending
