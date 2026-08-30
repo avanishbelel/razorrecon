@@ -9,8 +9,11 @@ from src.matching.tier1_exact import load_data, tier1_exact_match
 
 
 def tier2_fuzzy_match(invoices, bank, matched_invoice_ids, matched_bank_idx, threshold=80):
-    remaining_invoices = invoices[~invoices["invoice_id"].isin(matched_invoice_ids)]
-    remaining_bank = bank.drop(index=list(matched_bank_idx))
+    remaining_invoices = invoices[~invoices["invoice_id"].isin(matched_invoice_ids)].copy()
+    remaining_bank = bank.drop(index=list(matched_bank_idx)).copy()
+
+    remaining_invoices["invoice_date"] = pd.to_datetime(remaining_invoices["invoice_date"])
+    remaining_bank["txn_date"] = pd.to_datetime(remaining_bank["txn_date"])
 
     results = []
     used_bank_idx = set()
@@ -20,6 +23,10 @@ def tier2_fuzzy_match(invoices, bank, matched_invoice_ids, matched_bank_idx, thr
 
         for idx, brow in remaining_bank.iterrows():
             if idx in used_bank_idx:
+                continue
+
+            days_gap = (brow["txn_date"] - inv["invoice_date"]).days
+            if not (0 <= days_gap <= 10):  # tight window: fuzzy-matched clean payments settle fast
                 continue
 
             name_clean = inv["customer_name"].upper().replace(" ", "")
@@ -44,18 +51,13 @@ def tier2_fuzzy_match(invoices, bank, matched_invoice_ids, matched_bank_idx, thr
                 explanation=f"Name similarity {best_score}% against bank narration '{brow['description']}'."
             ))
 
-    return results
+    return results, used_bank_idx
 
 
 if __name__ == "__main__":
     invoices, settlements, bank = load_data()
     t1_results, matched_ids, matched_idx = tier1_exact_match(invoices, settlements, bank)
-    t2_results = tier2_fuzzy_match(invoices, bank, matched_ids, matched_idx)
+    t2_results, t2_bank_idx = tier2_fuzzy_match(invoices, bank, matched_ids, matched_idx)
 
     total_matched = len(t1_results) + len(t2_results)
     print(f"✅ Tier 1: {len(t1_results)} | Tier 2: {len(t2_results)} | Combined: {total_matched}/{len(invoices)}")
-    print(f"   Cumulative match rate: {total_matched/len(invoices)*100:.1f}%")
-
-    for r in t2_results[:5]:
-        print(f"\n{r.invoice_id}: {r.tier} | confidence {r.confidence}")
-        print(f"   {r.explanation}")

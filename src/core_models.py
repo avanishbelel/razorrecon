@@ -39,5 +39,5 @@ class ReconciliationResult(BaseModel):
     matched_amount: float
     expected_amount: float
     confidence: float
-    tier: Literal["TIER1_EXACT", "TIER2_FUZZY", "TIER3_LLM", "UNRESOLVED"]
+    tier: Literal["TIER1_EXACT", "TIER2_FUZZY", "TIER3_LLM", "TIER3_DETERMINISTIC", "UNRESOLVED"]
     explanation: str
